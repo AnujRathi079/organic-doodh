@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API_URL = "http://localhost:5000/api/auth";
+const API_URL = "https://organic-doodh-api.onrender.com/api/auth";
 
 export const loginUser = async (userData) => {
   const { data } = await axios.post(
